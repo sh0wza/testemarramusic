@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Monument";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/monumentextended-regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Monument";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/monumentextended-ultrabold.woff2") format("woff2");
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap");
+
+:root {
+  --font-monument: "Monument", sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: var(--font-montserrat);
+  overflow-x: hidden;
+}
+
+/* Monument font utility */
+.font-monument {
+  font-family: var(--font-monument);
+}
+
+/* Outline text effect */
+.text-outline {
+  -webkit-text-stroke: 1px #fff;
+  color: transparent;
+}
+
+/* Aspect ratio for videos */
+.aspect-video-custom {
+  aspect-ratio: 16 / 9;
+}
+
+/* Form fields */
+.form-input {
+  background-color: transparent;
+  border: 1px solid #a5a5a5;
+  color: #fff;
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  font-family: var(--font-montserrat);
+  font-size: 0.875rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-input::placeholder {
+  color: #a5a5a5;
+}
+
+.form-input:focus {
+  border-color: #fff;
+}
+
+/* Play button */
+.play-btn {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.2);
+  transition: background 0.2s;
+}
+
+.play-btn:hover {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* Smooth counter animation */
+@keyframes count-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
